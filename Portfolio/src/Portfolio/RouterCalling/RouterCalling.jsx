@@ -6,12 +6,12 @@ import Headerport from '../Header/Header1'
 
 export default function RouterCalling() {
   return (
-    <div className=' w-full min-h-screen bg-cover' style={{ backgroundImage: `url(${BgImage})`  }}>
+    <div className='  flex flex-col   w-full min-h-screen bg-cover' style={{ backgroundImage: `url(${BgImage})`  }}>
       <Headerport className=' w-full h-full bg-cover ' style={{ backgroundImage: `url(${BgImage})` }} />
-        <main >
+        <main className=' flex-grow' >
             <Outlet/>
         </main>
-    <Footer/>
+    <Footer />
     </div>
   )
 }
