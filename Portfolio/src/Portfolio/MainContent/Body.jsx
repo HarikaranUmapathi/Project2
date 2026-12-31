@@ -17,16 +17,16 @@ export default function Body() {
   }, []);
 
   return (
-    <div className="grid w-full grid-cols-1 items-center gap-8 px-4 pt-[10%] md:grid-cols-[minmax(0,1fr)_300px] md:gap-8 md:pl-[13%] md:pr-[8%]">
-      <div className="min-w-0">
-        <h1 className="pb-8 text-4xl text-white">Hi There</h1>
-        <h1 className="pb-[50px] text-4xl text-white">I'm <span className="text-sky-400">HARIKARAN</span></h1>
-        <h1 className="mt-4 text-4xl text-white">
+    <div className="mx-auto grid w-full max-w-7xl grid-cols-1 items-center gap-8 px-5 pb-12 pt-20 sm:px-8 sm:pt-24 md:grid-cols-[minmax(0,1fr)_minmax(0,300px)] md:gap-8 lg:pt-[10%]">
+      <div className="min-w-0 text-center md:text-left">
+        <h1 className="pb-6 text-3xl text-white sm:text-4xl">Hi There</h1>
+        <h1 className="pb-8 text-3xl text-white sm:pb-[50px] sm:text-4xl">I'm <span className="text-sky-400">HARIKARAN</span></h1>
+        <h1 className="mt-4 text-3xl text-white sm:text-4xl">
           {skills[currentSkillIndex]}
         </h1>
       </div>
       <div className="flex justify-center md:justify-end">
-        <img src={Working} alt="Developer working at a computer" className="mt-8 h-[200px] w-[300px] object-contain md:mt-[100px]" />
+        <img src={Working} alt="Developer working at a computer" className="mt-4 h-auto w-full max-w-[300px] object-contain md:mt-0" />
       </div>
     </div>
   );

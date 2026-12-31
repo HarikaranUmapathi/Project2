@@ -2,15 +2,15 @@ import { FaGithub, FaLinkedin } from 'react-icons/fa';
 
 export default function Footers() {
   return (
-    <div className='py-6 mt-auto'>
-      <div className='flex justify-between text-center flex-col md:flex-row '>
-        <h1 className='text-2xl mt-4  pl-[5rem]'>Designed and Developed by Harikaran</h1>
-        <h1 className='text-2xl mt-4 '>&copy;CopyRight 2025</h1>
-        <div className='flex mt-4 gap-5 justify-center pr-[5rem]'>
+    <footer className='mt-auto w-full py-6 text-white'>
+      <div className='mx-auto flex max-w-7xl flex-col items-center justify-between gap-4 px-5 text-center sm:px-8 md:flex-row md:text-left'>
+        <p className='text-base sm:text-lg'>Designed and Developed by Harikaran</p>
+        <p className='text-base sm:text-lg'>&copy; Copyright 2025</p>
+        <div className='flex items-center justify-center gap-5'>
           <a href="https://www.linkedin.com/in/harikaran-u-1994a130a?"><FaLinkedin className='text-2xl'/></a>
          <a href="https://github.com/HarikaranUmapathi?tab=repositories"> <FaGithub className='text-2xl'/> </a>
         </div>
       </div>
-    </div>
+    </footer>
   )
 }
